@@ -9,7 +9,9 @@ Building for macOS can be a little awkward as Xcode ships some CLI tools, necess
    ```shell
    PATH="$(brew --prefix coreutils)/libexec/gnubin:$(brew --prefix m4)/bin:$PATH" \
        ./bootstrap --skip-po
-   CPPFLAGS="-I$(brew --prefix gettext)/include -I$(brew --prefix readline)/include" LDFLAGS="-L$(brew --prefix gettext)/lib -L$(brew --prefix readline)/lib" ./configure
+   CPPFLAGS="-I$(brew --prefix gettext)/include -I$(brew --prefix readline)/include" \
+       LDFLAGS="-L$(brew --prefix gettext)/lib -L$(brew --prefix readline)/lib" \
+       ./configure
    ```
 
 2. Then make:
