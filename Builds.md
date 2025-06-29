@@ -13,6 +13,6 @@ Building for macOS can be a little awkward as Xcode ships some CLI tools, necess
 
 2. Then make:
 
-```shell
-make
-```
+   ```shell
+   make
+   ```
