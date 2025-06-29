@@ -5,3 +5,5 @@ plptools is a set of libraries and utilities for enabling Unix systems to commun
 - plpprintd—a print server for printing via the host.
 - sisinstall—a SIS package installer.
 Users are advised to see if plptools is provided with their system; at the time of writing (early 2008), plptools is packaged in Ubuntu and Debian.
+
+plptools can be built for a number of different systems and architectures. Check out [Builds](builds.md) for detailed instructions.
