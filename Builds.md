@@ -16,3 +16,32 @@ Building for macOS can be a little awkward as Xcode ships some CLI tools, necess
    ```shell
    make
    ```
+
+
+# Haiku
+
+Building on Haiku works with some caveats. There is a small bug with RegEx that makes `./configure` crash (see https://github.com/plptools/plptools/issues/23), which can be worked around with `--with-included-regex`.
+
+1. Install prerequisites:
+
+   ```shell
+   pkgman install libtool gnupg gettext readline_devel
+   ```
+
+2. Bootstrap and configure:
+
+   ```shell
+   ./bootstrap --skip-po
+   ./configure --use-included-regex
+   ```
+
+3. Then make:
+
+   ```shell
+   make
+   ```
+
+## Issues
+
+- Haiku's `usb_serial` drivers do not implement RS232 hardware control lines (see https://dev.haiku-os.org/ticket/19622), so USB RS232 adapters won't work with plptools. Physical serial ports work fine.
+- `plpfuse` won't compile when `userland_fs` is installed (if it isn't installed, `plpfuse` is skipped).
