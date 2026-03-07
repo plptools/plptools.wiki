@@ -69,7 +69,7 @@ The project has grown fairly organically over the last few decades and contains 
 
   ```cpp
   if (a) {
-    return true
+    return true;
   }
   ```
 
