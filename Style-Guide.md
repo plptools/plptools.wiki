@@ -77,7 +77,7 @@ if (a) {
 
 - indent using 4 spaces
 
-- for pointers or references, always use a single space between the type and '*' or '&', but no space between the '*' or '&' and the variable name (lifted from the [Qt Coding Style](https://wiki.qt.io/Qt_Coding_Style)):
+- for pointers or references, always use a single space between the type and `*` or `&`, but no space between the `*` or `&` and the variable name (lifted from the [Qt Coding Style](https://wiki.qt.io/Qt_Coding_Style)):
 
   ```cpp
   char *x;
