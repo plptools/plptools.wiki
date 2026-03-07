@@ -1,0 +1,78 @@
+The project has grown fairly organically over the last few decades and contains a mix of the styles that were fashionable at the time each part was authored. This has led to a codebase that's hard to read and maintain. In the interests of addressing this, we're trying to establish a documented style when questions arise, taking guidance and inspiration from other projects and things like the [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html) and the [Qt Coding Style](https://wiki.qt.io/Qt_Coding_Style).
+
+# Names
+
+- **classes** - upper camel case
+
+  ```cpp
+  class NCPSession {
+      // ...
+  }
+  ```
+
+- **namespaces** - use snake case
+
+  ```cpp
+  namespace path_utils {
+      // ...
+  }
+  ```
+
+  _Try to avoid ambiguous namespaces that might result in collisions. For example, use `path_utils` and not `path`. We may consider namespace prefixing or nesting in the future._
+
+- **variables** - lower camel case
+
+  ```cpp
+  NCPSession *ncpSession = new NCPSession(...);
+  ```
+
+- **member functions** - lower camel case
+
+  ```cpp
+  ncpSession->doSomething();
+  ```
+
+- **standalone functions** - snake case (in keeping with things like stdlib)
+
+  ```cpp
+  bool ncp_session_do_something() {
+      // ...
+  }
+  ```
+
+- **ivars** - lower camel case; permits construction without renaming arguments and makes use of ivars immediately apparent
+
+  ```cpp
+  class NCPSession {
+
+      NCPSession(NCP *ncp)
+      : ncp_(ncp) {}
+
+      // ..
+  private:
+      NCP *ncp_;
+  }
+  ```
+
+> [!IMPORTANT]
+> When using camel case, acronyms are always upper-cased unless they occur at the beginning of the name:
+>
+> ```cpp
+> class URLHandler {}
+> 
+> URLHandler *urlHandler = URLHandler();
+> ```
+
+# Control Flow
+
+No bare conditions:
+
+```cpp
+if (a) {
+  return true
+}
+```
+
+# Whitespace
+
+- Indent using 4 spaces.
