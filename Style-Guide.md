@@ -60,7 +60,7 @@ The project has grown fairly organically over the last few decades and contains 
 > ```cpp
 > class URLHandler {}
 > 
-> URLHandler *urlHandler = URLHandler();
+> URLHandler *urlHandler = new URLHandler();
 > ```
 
 # Control Flow
