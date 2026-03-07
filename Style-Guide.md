@@ -55,7 +55,7 @@ The project has grown fairly organically over the last few decades and contains 
   ```
 
 > [!IMPORTANT]
-> When using camel case, acronyms are always upper-cased unless they occur at the beginning of the name:
+> Acronyms are always upper-cased unless they occur at the beginning of the name in lower camel case:
 >
 > ```cpp
 > class URLHandler {}
