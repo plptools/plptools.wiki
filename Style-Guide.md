@@ -65,13 +65,13 @@ The project has grown fairly organically over the last few decades and contains 
 
 # Control Flow
 
-No bare conditions:
+- no bare conditions
 
-```cpp
-if (a) {
-  return true
-}
-```
+  ```cpp
+  if (a) {
+    return true
+  }
+  ```
 
 # Whitespace
 
