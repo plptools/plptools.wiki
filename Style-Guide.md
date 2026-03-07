@@ -84,3 +84,7 @@ if (a) {
   const QString &myString;
   const char * const y = "hello";
   ```
+
+# Line Length
+
+- code and comment lines shall be kept below 120 characters
