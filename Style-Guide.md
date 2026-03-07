@@ -87,4 +87,4 @@ The project has grown fairly organically over the last few decades and contains 
 
 # Line Length
 
-- code and comment lines shall be kept below 120 characters
+- code and comment lines shall be kept to a maximum of 120 characters
