@@ -23,7 +23,7 @@ The project has grown fairly organically over the last few decades and contains 
 - **variables** - lower camel case
 
   ```cpp
-  NCPSession *ncpSession = new NCPSession(...);
+  NCPSession *ncpSession = new NCPSession(/* ... */);
   ```
 
 - **member functions** - lower camel case
