@@ -26,20 +26,6 @@ The project has grown fairly organically over the last few decades and contains 
   NCPSession *ncpSession = new NCPSession(/* ... */);
   ```
 
-- **member functions** - lower camel case
-
-  ```cpp
-  ncpSession->doSomething();
-  ```
-
-- **standalone functions** - snake case (in keeping with things like stdlib)
-
-  ```cpp
-  bool ncp_session_do_something() {
-      // ...
-  }
-  ```
-
 - **member variables** - lower camel case; permits construction without renaming arguments and makes use of ivars immediately apparent
 
   ```cpp
@@ -51,6 +37,20 @@ The project has grown fairly organically over the last few decades and contains 
       // ..
   private:
       NCP *ncp_;
+  }
+  ```
+
+- **member functions** - lower camel case
+
+  ```cpp
+  ncpSession->doSomething();
+  ```
+
+- **standalone functions** - snake case (in keeping with things like stdlib)
+
+  ```cpp
+  bool ncp_session_do_something() {
+      // ...
   }
   ```
 
