@@ -40,7 +40,7 @@ The project has grown fairly organically over the last few decades and contains 
   }
   ```
 
-- **ivars** - lower camel case; permits construction without renaming arguments and makes use of ivars immediately apparent
+- **member variables (ivars)** - lower camel case; permits construction without renaming arguments and makes use of ivars immediately apparent
 
   ```cpp
   class NCPSession {
