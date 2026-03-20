@@ -32,7 +32,7 @@ Building on Haiku works with some caveats. There is a small bug with RegEx that 
 
    ```shell
    ./bootstrap --skip-po
-   ./configure --use-included-regex
+   ./configure --with-included-regex
    ```
 
 3. Then make:
