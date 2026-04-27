@@ -8,8 +8,10 @@ Building for macOS can be a little awkward as Xcode ships some CLI tools, necess
 
    ```sh
    PATH="$(brew --prefix coreutils)/libexec/gnubin:$(brew --prefix m4)/bin:$PATH" ./bootstrap --skip-po
-   CPPFLAGS="-I$(brew --prefix gettext)/include -I$(brew --prefix readline)/include" LDFLAGS="-L$(brew --prefix gettext)/lib -L$(brew --prefix readline)/lib" ./configure
+   CPPFLAGS="-I$(brew --prefix gettext)/include -I$(brew --prefix readline)/include" LDFLAGS="-L$(brew --prefix gettext)/lib -L$(brew --prefix readline)/lib -F/Library/Filesystems/macfuse.fs/Contents/Frameworks" ./configure
    ```
+
+   The `-F/Library/Filesystems/macfuse.fs/Contents/Frameworks` linker flag is only required if you want to build `plpfuse` but will be safely ignored if MacFuse isn't installed.
 
 2. Then make:
 
