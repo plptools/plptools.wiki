@@ -4,6 +4,22 @@ You can find an overview of how to build plptools on the project [README](https:
 
 Building for macOS can be a little awkward as Xcode ships some CLI tools, necessitating a some path manipulation to ensure the correct tools are used over Xcode's built-in versions.
 
+## Development
+
+Since macOS builds require quite some environment wrangling, we provide a convenience script for configuring macOS machines for development purposes that performs the `bootstrap` and `configure` steps, disables optimization, and runs `make` under `compiledb` to ensure there are updated symbols for language servers:
+
+```sh
+build-aux/configure-mac-development.sh
+```
+
+For subsequent builds, it is sufficient to call `make`:
+
+```sh
+make -j8
+```
+
+## Release
+
 1. Bootstrap and configure the project:
 
    ```sh
@@ -16,7 +32,7 @@ Building for macOS can be a little awkward as Xcode ships some CLI tools, necess
 2. Then make:
 
    ```sh
-   make
+   make -j8
    ```
 
 
