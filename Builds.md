@@ -76,6 +76,7 @@ Building on Haiku works with some caveats. There is a small bug with RegEx that 
 - autoconf
 - gettext
 - gmake (otherwise man files won't build)
+- git
 
 ## Build
 
