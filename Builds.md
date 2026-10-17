@@ -59,10 +59,9 @@ Building on Haiku works with some caveats. There is a small bug with RegEx that 
    make
    ```
 
-## Issues
-
-- Haiku's `usb_serial` drivers do not implement RS232 hardware control lines (see https://dev.haiku-os.org/ticket/19622), so USB RS232 adapters won't work with plptools. Physical serial ports work fine.
-- `plpfuse` won't compile when `userland_fs` is installed (if it isn't installed, `plpfuse` is skipped).
+> [!NOTE]
+> - Haiku's `usb_serial` drivers do not implement RS232 hardware control lines (see https://dev.haiku-os.org/ticket/19622), so USB RS232 adapters won't work with plptools. Physical serial ports work fine.
+> - `plpfuse` won't compile when `userland_fs` is installed (if it isn't installed, `plpfuse` is skipped).
 
 # FreeBSD
 
