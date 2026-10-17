@@ -66,25 +66,19 @@ Building on Haiku works with some caveats. There is a small bug with RegEx that 
 
 # FreeBSD
 
-## Packages
+- Install dependencies:
 
-- m4
-- libtool
-- gnupg
-- pkgconf
-- automake
-- autoconf
-- gettext
-- gmake (otherwise man files won't build)
-- git
+  ```sh
+  sudo pkg install -y m4 libtool git gnupg pkgconf automake autoconf gettext gmake
+  ```
 
-## Build
+- Build:
 
-```sh
-./bootstrap --skip-po
-LDFLAGS="-L/usr/local/lib/" ./configure
-gmake
-```
+  ```sh
+  ./bootstrap --skip-po
+  LDFLAGS="-L/usr/local/lib/" ./configure
+  gmake
+  ```
 
 # NetBSD
 
