@@ -82,27 +82,21 @@ Building on Haiku works with some caveats. There is a small bug with RegEx that 
 
 # NetBSD
 
-## Packages
+- Install dependencies:
 
-- m4
-- libtool-2.4.7
-- gnupg-1.4.23nb23
-- pkgconf
-- autoconf
-- automake
-- gettext-0.22.5
-- coreutils (for buiilding):
-  - `gnulib/gnulib-tool: 'join' program is buggy. Consider installing GNU coreutils.`
-- gmake (otherwise man files won't build)
-- git
+  ```sh
+  sudo pkgin -y install m4 libtool gnupg2 pkgconf autoconf automake gettext coreutils gmake git
+  ```
 
-## Build
+  coreutils is required to work around `gnulib/gnulib-tool: 'join' program is buggy. Consider installing GNU coreutils.`
 
-```sh
-./bootstrap --skip-po
-LDFLAGS="-L/usr/pkg/lib -Wl,--rpath=/usr/pkg/lib" ./configure
-gmake
-```
+- Build
+
+  ```sh
+  ./bootstrap --skip-po
+  LDFLAGS="-L/usr/pkg/lib -Wl,--rpath=/usr/pkg/lib" ./configure
+  gmake
+  ```
 
 # OpenBSD
 
