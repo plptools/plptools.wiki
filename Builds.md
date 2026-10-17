@@ -99,6 +99,7 @@ gmake
 - coreutils (for buiilding):
   - `gnulib/gnulib-tool: 'join' program is buggy. Consider installing GNU coreutils.`
 - gmake (otherwise man files won't build)
+- git
 
 ## Build
 
