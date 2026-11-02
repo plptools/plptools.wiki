@@ -1,5 +1,11 @@
 The project has grown fairly organically over the last few decades and contains a mix of the styles that were fashionable at the time each part was authored. This has led to a codebase that's hard to read and maintain. In the interests of addressing this, we're trying to establish a documented style when questions arise, taking guidance and inspiration from other projects and things like the [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html) and the [Qt Coding Style](https://wiki.qt.io/Qt_Coding_Style).
 
+# Pull Requests
+
+- Where possible, pull requests should be limited to a single, self-contained piece of functionality or work.
+- Pull request and commit messages should conform to [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
+- Pull requests should be squash-merged to ensure there's a single atomic commit on `main` which represents the feature.
+
 # Names
 
 - **classes** - upper camel case
