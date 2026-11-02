@@ -4,7 +4,7 @@ The project has grown fairly organically over the last few decades and contains 
 
 - Where possible, pull requests should be limited to a single, self-contained piece of functionality or work.
 - Pull request and commit messages should conform to [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
-- Pull requests should be squash-merged to ensure there's a single atomic commit on `main` which represents the feature.
+- Pull requests should be squashed to ensure there's a single atomic commit on `main` which represents the feature.
 
 # Names
 
